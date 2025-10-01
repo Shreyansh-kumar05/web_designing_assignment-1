@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fly without wings</title>
+</head>
+<body>
+
+    <!-- Main heading -->
+    <header>
+        <h1>Welcome to your next Fly without Wings</h1>
+        <p><a href="#contact"> Contact Us</a> | <a href="index.html">Return to Homepage </a> | <a href="https://www.lonelyplanet.com" target="_blank">Visit Lonely Planet</a></p>
+    </header>
+
+    <hr>
+
+    <!--Travelling Quotes which inpires us -->
+
+    
+        <h2>" <ins> <em> Travel and change of place impart new vigor to the mind</em> </ins> . "</h2>
+        <h4>---Seneca</h4>
+    <hr>
+
+        <!-- introduction section  -->
+
+        <p></p>
+        <h2>About Our Journeys</h2>
+        <p>
+            Travelling holds a special place in our life as it opens doors to <strong> <em>new experiences , cultures and perspectives. </em></strong> It teaches us to step beyond our comfort zones, discover the beauty of the unknown, and appreciate the diversity of the world. Each journey becomes a story that enriches our soul, making us wiser, more compassionate, and deeply connected to life itself.
+        </p>
+        <p>
+            Our mission is to help you <strong><em>explore the world</em></strong> with ease and comfort.  Whether you're hiking in <em>the mountains</em>, enjoying a sunset at <em> the beach</em>, 
+            or immersing yourself in <em>city life</em>, each journey adds 
+            stories worth sharing. <br> <strong>"Start your adventure today!"</strong> 
+        </p>
+    <!-- i used strike part in table section .. -->
+     <hr>
+    <br>
+
+    <!-- Images Section -->
+    
+        <h2>Travel Highlights</h2>
+        <p>Check out our featured travel destination and activity:</p>
+        <img src="https://i0.wp.com/handluggageonly.co.uk/wp-content/uploads/2023/10/Best-Things-To-Do-In-Paris-France-23.jpg?resize=1000%2C1500&ssl=1" alt="Eiffel Tower in Paris" width="500">
+        <br>
+        <img src="https://cdn.sanity.io/images/xhhnkk4g/production/532e0827fde9739f70b914e32f885066be5024c3-1080x720.png?w=3840&q=65&fit=clip&auto=format" alt="Scuba Diving Adventure in Paris" width="500">
+        <img src="https://blogassets.airtel.in/wp-content/uploads/2023/05/felix-rostig-UmV2wr-Vbq8-unsplash.jpg" alt=" mountains" width = "500">
+
+    <hr>
+
+    <!-- Lists Section -->
+
+    
+        <h2>Plan Your Trip</h2>
+
+        <!-- Ordered List -->
+
+        <h3>Top 5 Travel Destinations</h3>
+        <ol type = I >
+            <li>Paris, France</li>
+            <li>Tokyo, Japan</li>
+            <li>New York City, USA</li>
+            <li>Rome, Italy</li>
+            <li>Sydney, Australia</li>
+        </ol>
+
+        <!-- Unordered List -->
+
+        <h3>Travel Essentials to Pack</h3>
+        <ul>
+            <li>Passport & ID</li>
+            <li>Travel Insurance</li>
+            <li>Comfortable Shoes</li>
+            <li>Camera</li>
+            <li>Snacks</li>
+        </ul>
+
+        <!-- Definition List -->
+
+        <h3>Travel Glossary</h3>
+        <dl>
+            <dt>Backpacking :</dt>
+            <dd>A low-cost, independent style of travel with a backpack.</dd>
+            <dt>Visa :</dt>
+            <dd>An official authorization or endorsement , typically stamp or sticker placed in a passport , permitting entry into and travel within a particular country or territory for a specified period .</dd>
+            <dt>Itinerary :</dt>
+            <dd>A planned schedule of your trip, including places to be visited and planned activities and times.</dd>
+        </dl>
+    
+
+    <hr>
+
+    <!-- Table Section -->
+    <section>
+        <h2>Travel Packages</h2>
+        <table border="1" cellpadding = "8">
+            <thead>
+                <tr>
+                    <th>Destination</th>
+                    <th>Price</th>
+                    <th>Duration</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Paris, France</td>
+                    <td>Rs. <s>2,00,000</s> 1,50,999</td>
+                    <td>5 Days</td>
+                </tr>
+                <tr>
+                    <td>Tokyo, Japan</td>
+                    <td>Rs. <s>2,50,000</s> 1,89,399 </td>
+                    <td>7 Days</td>
+                </tr>
+                <tr>
+                    <td>Rome, Italy</td>
+                    <td>Rs. <s>1,78,999</s> 1,50,000</td>
+                    <td>4 Days</td>
+                </tr>
+                <tr>
+                    <td>Sydney, Australia</td>
+                    <td>Rs. <s>1,50,000</s> 1,30,000</td>
+                    <td>6 Days</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- Contact Section -->
+
+        <h2>Contact Us</h2>
+        <p>If you have any questions, feel free to <b>reach out</b> to us via email at 
+        <a href="flywithoutwings.com">info@Flywithoutwings.com</a></p>
+
+    <!-- Footer Section -->
+    <footer>
+        <p> 2025 <em> <strong>'Fly Without Wings'</strong></em></p>
+    </footer>
+
+</body>
+</html>
